@@ -6,10 +6,13 @@ AI와 함께 설계하고 검증하는 소프트웨어 엔지니어링 실험실
 
 | 요일 | 주제 | 결과물 |
 | --- | --- | --- |
-| 월 | AI 에이전트 | 도구 호출, 평가, 작업 분해 실험 |
-| 화 | Swift / iOS | 동시성, 아키텍처, 테스트 예제 |
-| 목 | 개발 자동화 | 하네스, 품질 게이트, CI 개선 |
-| 금 | 유틸리티 | 웹·백엔드·개발 도구의 작은 기능 구현 |
+| 월 | AI 에이전트 | LLM 협업, 도구 호출, 평가 |
+| 화 | Swift / iOS | 아키텍처, 동시성, 테스트 예제 |
+| 수 | Flutter | 크로스 플랫폼, 상태 관리, UI 설계 |
+| 목 | 개발 자동화 | 에이전트 하네스, 품질 게이트, CI/CD |
+| 금 | 웹 / 유틸리티 | Next.js, TypeScript, 재사용 가능한 도구 |
+| 토 | 백엔드 | API 설계, Kotlin/Java, PostgreSQL |
+| 일 | 코드 품질 | 테스트, 성능, 리팩터링, 설계 노트 |
 
 ## 실험 원칙
 
@@ -23,7 +26,10 @@ AI와 함께 설계하고 검증하는 소프트웨어 엔지니어링 실험실
 
 - `experiments/ai-agents/` — 에이전트 및 평가
 - `experiments/ios/` — Swift 및 모바일 설계
+- `experiments/flutter/` — 크로스 플랫폼
 - `experiments/automation/` — 개발 자동화
-- `experiments/utilities/` — 재사용 가능한 도구
+- `experiments/utilities/` — 웹 및 재사용 가능한 도구
+- `experiments/backend/` — 백엔드 및 데이터베이스
+- `experiments/quality/` — 테스트, 성능, 리팩터링
 
 각 실험은 목적, 구현, 실행·테스트 방법, 한계 및 다음 개선점을 포함합니다.
