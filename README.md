@@ -1,2 +1,29 @@
-# ai-engineering-lab
-AI-assisted engineering experiments: Swift, mobile architecture, agent harnesses, automation and testing.
+# AI Engineering Lab
+
+AI와 함께 설계하고 검증하는 소프트웨어 엔지니어링 실험실입니다. 모바일 개발, 에이전트 하네스, 자동화 및 테스트를 중심으로 재현 가능한 예제와 기술 노트를 축적합니다.
+
+## 실험 트랙
+
+| 요일 | 주제 | 결과물 |
+| --- | --- | --- |
+| 월 | AI 에이전트 | 도구 호출, 평가, 작업 분해 실험 |
+| 화 | Swift / iOS | 동시성, 아키텍처, 테스트 예제 |
+| 목 | 개발 자동화 | 하네스, 품질 게이트, CI 개선 |
+| 금 | 유틸리티 | 웹·백엔드·개발 도구의 작은 기능 구현 |
+
+## 실험 원칙
+
+- 작고 독립적인 문제를 선택하고, 실행 방법과 검증 기준을 명시합니다.
+- 코드와 테스트, 설계 선택의 이유를 함께 기록합니다.
+- 실행하지 않은 테스트는 통과했다고 표시하지 않습니다.
+- 민감한 데이터, API 키, 회사 코드 및 비공개 프로젝트 정보는 게시하지 않습니다.
+- AI가 생성하거나 보조한 결과물임을 명시하고, 사용자의 검토와 실제 수행을 구분합니다.
+
+## 구성 계획
+
+- `experiments/ai-agents/` — 에이전트 및 평가
+- `experiments/ios/` — Swift 및 모바일 설계
+- `experiments/automation/` — 개발 자동화
+- `experiments/utilities/` — 재사용 가능한 도구
+
+각 실험은 목적, 구현, 실행·테스트 방법, 한계 및 다음 개선점을 포함합니다.
