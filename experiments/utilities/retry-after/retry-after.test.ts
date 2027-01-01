@@ -1,0 +1,12 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { retryDelay } from './retry-after.ts';
+const now = Date.UTC(2027, 0, 1);
+test('delta seconds', () => assert.equal(retryDelay(' 2 ', now, 2000), 2000));
+test('HTTP date', () => assert.equal(retryDelay(new Date(now + 3000).toUTCString(), now, 4000), 3000));
+test('past date', () => assert.equal(retryDelay(new Date(now - 1000).toUTCString(), now, 0), 0));
+test('budget exceeded', () => assert.equal(retryDelay('3', now, 2000), null));
+test('huge delay', () => assert.equal(retryDelay('999999999999999999999', now, 2000), null));
+test('invalid or absent header', () => { for (const h of [null, '-1', '1.5', '1e3', 'Fri, 32 Jan 2027 00:00:00 GMT']) assert.equal(retryDelay(h, now, 2000), 1000); });
+test('fallback exceeds budget', () => assert.equal(retryDelay(null, now, 500), null));
+test('invalid budget', () => assert.throws(() => retryDelay('1', now, -1), RangeError));
